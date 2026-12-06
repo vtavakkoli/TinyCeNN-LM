@@ -101,6 +101,12 @@ Do not call a checkpoint “best” merely because it is the newest upload. Prom
 
 Earlier notebooks are explicitly labeled as archived. Shared architecture implementations, training runners and regression tests stay available for comparisons. See the [migration guide](docs/NOTEBOOK_MIGRATION.md) for moved paths and the original revision.
 
+## Software citation and archival releases
+
+Citation metadata is available in [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json). For reproducible research, cite the DOI of the specific archived software version once it is published on Zenodo. The repository's [releases](https://github.com/vtavakkoli/TinyCeNN-LM/releases) provide source snapshots.
+
+Pretrained checkpoints and external datasets are subject to their own licenses and availability. See [MODEL_STATUS.md](MODEL_STATUS.md) for the distinction between validated references and experimental tracks.
+
 ## License
 
 [MIT](LICENSE)
