@@ -1,5 +1,7 @@
 # TinyCeNN-LM
 
+[![DOI](https://zenodo.org/badge/github/1363142379.svg)](https://doi.org/10.5281/zenodo.24901948)
+
 **A research lab for compact recurrent memory and selective Transformer-layer replacement.**
 
 [Notebook catalog](notebooks/README.md) · [Model status](MODEL_STATUS.md) · [Architecture guide](NONLINEAR_READOUT.md) · [Archived experiments](notebooks/archive/README.md)
@@ -103,7 +105,7 @@ Earlier notebooks are explicitly labeled as archived. Shared architecture implem
 
 ## Software citation and archival releases
 
-Citation metadata is available in [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json). For reproducible research, cite the DOI of the specific archived software version once it is published on Zenodo. The repository's [releases](https://github.com/vtavakkoli/TinyCeNN-LM/releases) provide source snapshots.
+Citation metadata is available in [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json). For reproducible research, cite the specific archived software version: [v0.1.0 — DOI: 10.5281/zenodo.24901949](https://doi.org/10.5281/zenodo.24901949). The [repository-wide DOI](https://doi.org/10.5281/zenodo.24901948) links to the Zenodo record for all versions. The repository's [releases](https://github.com/vtavakkoli/TinyCeNN-LM/releases) provide source snapshots.
 
 Pretrained checkpoints and external datasets are subject to their own licenses and availability. See [MODEL_STATUS.md](MODEL_STATUS.md) for the distinction between validated references and experimental tracks.
 
