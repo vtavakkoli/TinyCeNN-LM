@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this version of TinyCeNN-LM."
+title: "TinyCeNN-LM: Quality-Gated Conversion of Pretrained Attention with CeNN-Inspired Cellular-Recurrent Layers"
+type: software
+authors:
+  - family-names: Tavakkoli
+    given-names: Vahid
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/vtavakkoli/TinyCeNN-LM"
+abstract: >-
+  Research software for selective conversion of pretrained Transformer layers into cellular-recurrent and compact memory architectures. It includes quality-gated sequential replacement, rollback, architecture implementations, training and evaluation scripts, Colab notebooks, and regression tests. Experimental tracks and externally hosted pretrained checkpoints are distinct from validated results; see MODEL_STATUS.md for scope and limitations.
+keywords:
+  - cellular neural networks
+  - large language models
+  - recurrent memory
+  - attention replacement
+  - quality-gated conversion
+  - model compression
+  - research software
